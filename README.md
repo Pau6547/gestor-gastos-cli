@@ -1,44 +1,44 @@
-# Gestor de Gastos e Ingresos (CLI)
+# Expense & Income Tracker (CLI)
 
-Aplicación sencilla de consola hecha en Python para registrar ingresos y gastos personales, calcular el balance total y guardar el historial automáticamente en un archivo JSON.
+A simple command-line Python application to track personal income and expenses, calculate the total balance, and automatically persist records in a local JSON file.
 
-> **Nota:** Este proyecto fue escrito **100% a mano desde cero** como ejercicio práctico para retomar Python y reforzar fundamentos de programación antes de avanzar hacia proyectos de datos e IA.
+> **Note:** This project was written **100% by hand from scratch** as a practical exercise to refresh Python fundamentals before moving on to data and AI projects.
 
-## Funcionalidades
+## Features
 
-- Registrar ingresos (`income`) y gastos (`expense`) con monto y justificación. (i/e)
-- Validar entradas numéricas para evitar cierres inesperados (`try/except`).
-- Ver todos los registros numerados junto con el total de ingresos, total de gastos y balance. (v)
-- Eliminar registros por número. (d)
-- Persistencia automática en `data.json`.
+- Record income (`i`) and expenses (`e`) with an amount and a justification.
+- Validate numeric input with `try/except` to prevent crashes on invalid values.
+- Display all records numbered along with total income, total expenses, and current balance.
+- Delete individual records by number.
+- Automatic persistence in `data.json` (created automatically as an empty list if it does not exist).
 
-## Conceptos practicados
+## Concepts Practiced
 
-- Listas y diccionarios en Python
-- Bucles (`while`, `for`, `enumerate`) y condicionales (`if/elif/else`)
-- Funciones, parámetros, `return` y alcance de variables
-- Manejo de errores (`try/except`)
-- Lectura y escritura de archivos con `with` y el módulo `json`
-- Control de versiones con Git y gestión de proyectos con `uv`
+- Python lists and dictionaries
+- Loops (`while`, `for`, `enumerate`) and conditionals (`if/elif/else`)
+- Functions, parameters, `return`, and variable scope
+- Error handling (`try/except`)
+- File I/O with `with` and the `json` module
+- Version control with Git/GitHub and project management with `uv`
 
-## Cómo ejecutarlo
+## How to Run
 
-Requisitos: Python 3.12+ (o `uv`).
+Requirements: Python 3.12+ (or `uv`).
 
 ```bash
-# Con uv
+# Using uv
 uv run main.py
 
-# O directamente con Python
+# Or directly with Python
 python3 main.py
 ```
 
-## Opciones del menú
+## Menu Options
 
-| Tecla | Acción |
+| Key | Action |
 | :---: | :--- |
-| `i` | Agregar un ingreso |
-| `e` | Agregar un gasto |
-| `v` | Ver registros y balance total |
-| `d` | Eliminar un registro |
-| `q` | Guardar y salir |
+| `i` | Add an income entry |
+| `e` | Add an expense entry |
+| `v` | View all records and total balance |
+| `d` | Delete a record |
+| `q` | Save and quit |
